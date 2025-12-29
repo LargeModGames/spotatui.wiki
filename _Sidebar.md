@@ -1,4 +1,4 @@
-**📚 Documentation**
+## 📚 Documentation
 
 - [🏠 Home](Home)
 - [📦 Installation](Installation)
@@ -7,7 +7,7 @@
 - [⌨️ Keybindings](Keybindings)
 - [🗺️ Roadmap](Roadmap)
 
-**🔗 Links**
+## 🔗 Links
 
 - [GitHub](https://github.com/LargeModGames/spotatui)
 - [Releases](https://github.com/LargeModGames/spotatui/releases)
