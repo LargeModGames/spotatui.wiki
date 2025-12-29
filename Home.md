@@ -2,6 +2,7 @@
 
 Welcome! This wiki contains detailed documentation for [spotatui](https://github.com/LargeModGames/spotatui), a Spotify client for the terminal written in Rust.
 
+[![Songs played using Spotatui](https://img.shields.io/badge/dynamic/json?url=https://spotatui-counter.spotatui.workers.dev&query=count&label=Songs%20played%20using%20spotatui&labelColor=0b0f14&color=1ed760&logo=spotify&logoColor=1ed760&style=flat-square&cacheSeconds=600)](https://github.com/LargeModGames/spotatui)
 
 ## Getting Started
 
@@ -23,4 +24,4 @@ Welcome! This wiki contains detailed documentation for [spotatui](https://github
 
 - **[Report a bug](https://github.com/LargeModGames/spotatui/issues/new)** - Found an issue?
 - **[Discussions](https://github.com/LargeModGames/spotatui/discussions)** - Questions and ideas
-- **[Help Wanted](https://github.com/LargeModGames/spotatui#-help-wanted)** - Ways to contribute
+- **[Help Wanted](https://github.com/LargeModGames/spotatui/blob/main/CONTRIBUTING.md)** - Ways to contribute

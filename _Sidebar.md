@@ -5,6 +5,7 @@
 ### [⚙️ Configuration](Configuration)
 ### [🎨 Themes](Themes)
 ### [⌨️ Keybindings](Keybindings)
+### [🎵 Native Streaming](Native-Streaming)
 ### [🗺️ Roadmap](Roadmap)
 
 ## 🔗 Links
