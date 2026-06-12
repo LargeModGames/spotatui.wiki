@@ -13,7 +13,11 @@ Welcome! This wiki contains detailed documentation for [spotatui](https://github
 ## Features
 
 - **[Themes](Themes)** - Built-in presets and custom color schemes
-- **[Native Streaming](Native-Streaming)** - Play music directly without Spotify app
+- **[Native Streaming](Native-Streaming)** - Play music directly without the Spotify app
+- **[Listening Party](Listening-Party)** - Synced playback with friends in real time
+- **[Friends](Friends)** - See what friends are listening to
+- **[Lua Plugins](Lua-Plugins)** - Extend spotatui with scripts
+- **[CLI Usage](CLI-Usage)** - Control spotatui from your shell
 
 ## Development
 

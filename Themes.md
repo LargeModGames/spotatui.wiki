@@ -7,7 +7,9 @@ spotatui comes with several built-in theme presets. Access them via `Alt-,` > Th
 | Preset           | Description                       |
 | ---------------- | --------------------------------- |
 | Default (Cyan)   | Original spotatui theme           |
+| Pookie Pink      | Soft pink palette                 |
 | Spotify          | Official Spotify green (#1DB954)  |
+| Vesper           | Warm, minimal dark theme          |
 | Dracula          | Popular dark purple/pink theme    |
 | Nord             | Arctic, bluish color palette      |
 | Solarized Dark   | Classic dark theme                |
@@ -15,13 +17,17 @@ spotatui comes with several built-in theme presets. Access them via `Alt-,` > Th
 | Gruvbox          | Warm retro groove colors          |
 | Gruvbox Light    | Light variant with warm colors    |
 | Catppuccin Mocha | Popular pastel dark theme         |
+| Custom           | Your own colors from `config.yml` |
+
+Select a preset by name with `theme.preset` in your config, or pick one in the in-app Theme settings.
 
 ## Custom Themes
 
-You can create custom themes in `~/.config/spotatui/config.yml`:
+Set `theme.preset: Custom` and define your own colors in `~/.config/spotatui/config.yml`:
 
 ```yaml
 theme:
+  preset: Custom
   active: "137, 180, 250"      # Current playing song
   banner: "180, 190, 254"      # The "spotatui" banner
   error_border: "243, 139, 168"
@@ -37,6 +43,7 @@ theme:
   text: "205, 214, 244"
   header: "255, 255, 255"
   background: "30, 30, 46"
+  highlighted_lyrics: "137, 180, 250"   # Current line in the lyrics view
 ```
 
 ### Color Values
@@ -47,8 +54,12 @@ theme:
 text: "205, 214, 244"    # RGB format: "red, green, blue" (0-255)
 ```
 
-> **Note:** Terminal color names like `Red`, `Cyan`, etc. are also supported but render differently depending on your terminal's color scheme. For consistent themes, use RGB values.
+> **Note:** Terminal color names like `Red`, `Cyan`, etc. are also supported but render differently
+> depending on your terminal's color scheme. For consistent themes, use RGB values. The special value
+> `Reset` uses your terminal's default for that element.
 
 ## Contributing Themes
 
-Want to add a new theme preset? See [CONTRIBUTING.md](https://github.com/LargeModGames/spotatui/blob/main/CONTRIBUTING.md) and check out `src/user_config/theme.rs` for examples.
+Want to add a new theme preset? See
+[CONTRIBUTING.md](https://github.com/LargeModGames/spotatui/blob/main/CONTRIBUTING.md) and check out
+`src/core/user_config.rs` for the preset definitions.

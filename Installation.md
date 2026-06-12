@@ -126,6 +126,23 @@ If you installed via a package manager (AUR, cargo, etc.), update through there 
 
 ---
 
+## Command-Line Usage
+
+Beyond the TUI, spotatui has a full command-line interface for scripting playback, searching, and
+managing plugins — see **[CLI Usage](CLI-Usage)** for the complete reference.
+
+Useful top-level flags:
+
+| Flag | Purpose |
+| --- | --- |
+| `-c, --config <PATH>` | Use a custom config file |
+| `--completions <SHELL>` | Print shell completions (`bash`/`zsh`/`fish`/`power-shell`/`elvish`) |
+| `--reconfigure-auth` | Re-run the authentication setup wizard |
+| `-U, --no-update` | Skip the auto-update check on this launch |
+| `-t, --tick-rate <MS>` | Override the UI tick rate |
+
+---
+
 ## Connecting to Spotify
 
 spotatui needs to connect to Spotify's API. Instructions are shown when you first run the app.

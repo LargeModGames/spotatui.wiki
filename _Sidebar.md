@@ -6,6 +6,10 @@
 ### [🎨 Themes](Themes)
 ### [⌨️ Keybindings](Keybindings)
 ### [🎵 Native Streaming](Native-Streaming)
+### [🎉 Listening Party](Listening-Party)
+### [👥 Friends](Friends)
+### [🧩 Lua Plugins](Lua-Plugins)
+### [💻 CLI Usage](CLI-Usage)
 ### [🗺️ Roadmap](Roadmap)
 
 ## 🔗 Links
