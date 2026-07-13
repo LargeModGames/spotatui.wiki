@@ -10,6 +10,11 @@ If you have Rust installed:
 cargo install spotatui
 ```
 
+### Windows
+```bash
+winget install spotatui
+```
+
 ### Pre-built Binaries
 
 Download from [GitHub Releases](https://github.com/LargeModGames/spotatui/releases/latest):
@@ -59,6 +64,7 @@ spotatui uses the `portaudio` backend for better stability and bluetooth device 
 ```bash
 brew install portaudio
 ```
+
 
 ---
 
