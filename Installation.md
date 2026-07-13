@@ -15,6 +15,19 @@ cargo install spotatui
 winget install spotatui
 ```
 
+
+### macOS
+```bash
+brew tap LargeModGames/spotatui
+brew install spotatui
+```
+
+spotatui uses the `portaudio` backend for better stability and bluetooth device support (AirPods, etc.):
+
+```bash
+brew install portaudio
+```
+
 ### Pre-built Binaries
 
 Download from [GitHub Releases](https://github.com/LargeModGames/spotatui/releases/latest):
@@ -56,15 +69,6 @@ sudo dnf install pipewire
 ```
 
 > **Note:** Most modern Linux distributions already have PipeWire installed by default.
-
-### macOS
-
-spotatui uses the `portaudio` backend for better stability and bluetooth device support (AirPods, etc.):
-
-```bash
-brew install portaudio
-```
-
 
 ---
 
