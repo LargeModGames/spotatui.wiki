@@ -5,12 +5,9 @@ computer without needing an external player like spotifyd.
 
 ## Setup
 
-The native streaming feature uses a separate authentication flow. On first run:
-
-1. Your browser will open to Spotify's authorization page
-2. **Important:** The redirect URI will be `http://127.0.0.1:8989/login` - this is different from the main app's callback URL
-3. After authorizing, "spotatui" will appear in your Spotify Connect device list
-4. Credentials are cached so you only need to do this once
+Native streaming uses the Spotify login, so there is no separate setup. After you log in (see
+[Connecting to Spotify](Installation#connecting-to-spotify)), "spotatui" appears in your Spotify
+Connect device list.
 
 ## How It Works
 
@@ -21,11 +18,11 @@ The native streaming feature uses a separate authentication flow. On first run:
 ## Notes
 
 - Native streaming is **enabled by default** when built with the `streaming` feature
-- A Spotify **Premium** account is required for playback (free accounts fall back to controlling other
-  devices via the Web API)
-- The streaming authentication uses a different client than the main app's API controls
-- A stable device id is persisted under `~/.config/spotatui/streaming_cache/` so reconnecting does not
-  leave "ghost" Connect devices behind
+- A Spotify **Premium** account is required; the login refuses a free account
+- The login, the audio cache and a stable device id are stored in the app cache directory, for example
+  `~/.cache/spotatui/streaming_cache/` (or `$XDG_CACHE_HOME/spotatui/streaming_cache/` when
+  `XDG_CACHE_HOME` is set to an absolute path). The stable device id keeps reconnects from leaving
+  "ghost" Connect devices behind
 
 ---
 
@@ -85,4 +82,4 @@ Game Bar controls. This enables:
 
 This integration is built on `smtc-tokio`, is enabled by default on Windows builds (feature
 `windows-media`), and activates when the native player is running. Media keys are routed to the native
-player when a native track is loaded, otherwise to the Spotify Web API.
+player when a native track is loaded, otherwise to the active Spotify Connect device.

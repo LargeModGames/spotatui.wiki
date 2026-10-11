@@ -15,7 +15,7 @@ Running `spotatui` with no subcommand launches the TUI.
 | --- | --- |
 | `-t, --tick-rate <MS>` | Override the UI tick rate |
 | `-c, --config <PATH>` | Use a custom config file |
-| `--reconfigure-auth` | Re-run the authentication setup wizard |
+| `--reconfigure-auth` | Forget the cached Spotify login and log in again |
 | `--completions <SHELL>` | Print shell completions (`bash`/`zsh`/`fish`/`power-shell`/`elvish`) |
 | `-U, --no-update` | Skip the auto-update check on this launch |
 

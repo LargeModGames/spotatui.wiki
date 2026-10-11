@@ -2,7 +2,8 @@
 
 A configuration file is located at `~/.config/spotatui/config.yml`.
 
-> **Note:** This is not to be confused with `client.yml`, which handles Spotify authentication.
+> **Note:** Older versions also wrote a `client.yml` for the Spotify login. spotatui no longer uses it
+> for the login; it copies its native-streaming settings into `config.yml` once.
 
 You can point spotatui at a different file with `spotatui --config /path/to/config.yml`.
 

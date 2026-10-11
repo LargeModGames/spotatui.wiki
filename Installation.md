@@ -147,7 +147,7 @@ Useful top-level flags:
 | --- | --- |
 | `-c, --config <PATH>` | Use a custom config file |
 | `--completions <SHELL>` | Print shell completions (`bash`/`zsh`/`fish`/`power-shell`/`elvish`) |
-| `--reconfigure-auth` | Re-run the authentication setup wizard |
+| `--reconfigure-auth` | Forget the cached Spotify login and log in again |
 | `-U, --no-update` | Skip the auto-update check on this launch |
 | `-t, --tick-rate <MS>` | Override the UI tick rate |
 
@@ -155,13 +155,13 @@ Useful top-level flags:
 
 ## Connecting to Spotify
 
-spotatui needs to connect to Spotify's API. Instructions are shown when you first run the app.
+spotatui talks to Spotify the way the official app does. It needs no Spotify developer app and no
+client ID, and Spotify in spotatui needs a **Premium** account.
 
-1. Go to the [Spotify Dashboard](https://developer.spotify.com/dashboard/applications)
-2. Click **Create an app**
-3. Note your `Client ID` and `Client Secret`
-4. Click **Edit Settings**
-5. Add these Redirect URIs:
-   - `http://127.0.0.1:8888/callback` (API authentication)
-   - `http://127.0.0.1:8989/login` (native streaming)
-6. Save and run `spotatui`
+To log in, pick Spotify on the first run, or press `d` and pick Spotify later. spotatui shows a short
+code and opens Spotify's pairing page in your browser. Confirm the code there; the login is cached, so
+this happens once. Run `spotatui --reconfigure-auth` to forget the login and log in again, for example
+with another account.
+
+A `client.yml` from an older version stays on disk and is no longer used for the login. spotatui copies
+its native-streaming settings and saved device into `config.yml` and `state.yml` once.

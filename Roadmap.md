@@ -10,8 +10,9 @@ The goal is to eventually implement almost every Spotify feature.
 
 ## Spotify API Coverage
 
-This table shows what is possible with the Spotify API, what is implemented, and whether it's
-essential.
+This table shows what is possible with the Spotify Web API, what is implemented, and whether it's
+essential. spotatui keeps the Web API's request shapes but answers them from Spotify's internal API,
+the one the official app uses, so it needs no client ID and no developer app.
 
 | API Method | Implemented | Description | Essential |
 | --- | :---: | --- | :---: |
@@ -23,7 +24,7 @@ essential.
 | artists | ✅ | Get multiple artists | No |
 | artist_albums | ✅ | Get an artist's albums | Yes |
 | artist_top_tracks | ✅ | Get an artist's top tracks | Yes |
-| artist_related_artists | ✅ | Get similar artists | Yes |
+| artist_related_artists | ⚠️ | Get similar artists (the internal API returns none for now) | Yes |
 | **Albums** |
 | album | ✅ | Get a single album by ID | Yes |
 | albums | ✅ | Get multiple albums | No |
